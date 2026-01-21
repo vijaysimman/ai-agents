@@ -177,4 +177,4 @@ if __name__ == "__main__":
             answer = run(query)
             print(f"\n✓ {answer}\n")
         except Exception as e:
-            print(f"⚠️  Error: {e}\n")
+            print(f"⚠️  Error: {e}\n")p
